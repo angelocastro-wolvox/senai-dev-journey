@@ -23,7 +23,7 @@ Utilizo este espaço para documentar minha evolução técnica, unindo pensament
 - **Abstração e Algoritmos:** Variáveis, tipos de dados, constantes e álgebra booleana.
 - **Estruturas de Controle:** Condicionais (`se/então`, `if/else`) e laços de repetição (`para/enquanto`, `for/while`).
 - **Estruturas de Dados:** Vetores, matrizes, pilhas, filas, busca e ordenação.
-- **Ferramentas:** Portugol Studio e primeiros scripts em Python.
+- **Ferramentas:** Python, MySQL, n8n.
 
 ### 2. Programação Orientada a Objetos (POO) e Boas Práticas
 - **Python (POO):** Classes, objetos, encapsulamento, construtor (`__init__`), princípio da responsabilidade única (SRP) e exceções personalizadas.
